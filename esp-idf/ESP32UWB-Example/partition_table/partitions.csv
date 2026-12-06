@@ -1,0 +1,17 @@
+# Name,     Type,  SubType,  Offset,   Size,     Flags
+# 1. 系统基础分区 (保留 128K)
+nvs,        data, nvs,       0x9000,   0x10000,
+otadata,    data, ota,       ,         0x2000,
+phy_init,   data, phy,       ,         0x1000,
+# OTA AES-256 密钥专用 NVS (16KB, 填满 phy 与 factory@0x20000 之间空隙) ；逻辑见 ota_session.c / ota_key_partition.h
+ota_aes,    data, nvs,       ,         16K,
+
+# 2. 三个完全对称的 App 分区 (3MB x 3 = 9MB)
+# 这样你只需要维护一个固件版本
+factory,    app,  factory,   0x20000,  3M,
+ota_0,      app,  ota_0,     ,         3M,
+ota_1,      app,  ota_1,     ,         3M,
+
+# 3. 用户数据存储分区
+# 6976K
+storage,    data, spiffs,    ,         6976K,

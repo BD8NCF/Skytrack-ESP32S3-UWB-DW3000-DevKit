@@ -1,0 +1,13 @@
+## IDF Component Manager Manifest File
+version: 0.0.1
+dependencies:
+  #espressif/mdns: ^1.0.3
+  ## Required IDF version
+  idf:
+    version: '>=5.0'
+  protocol_examples_common:
+    path: ${IDF_PATH}/examples/common_components/protocol_examples_common
+  espressif/led_indicator: '*'
+  # espressif/esp_tinyusb: ^1.7.6~1
+  # SSD1306 OLED + LVGL (与 ESP-IDF examples/peripherals/lcd/i2c_oled 一致) 
+  # lvgl/lvgl: "9.2.0"

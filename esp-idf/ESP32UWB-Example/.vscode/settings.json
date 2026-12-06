@@ -1,0 +1,8 @@
+{
+  "idf.currentSetup": "C:\\esp\\v5.5.4\\esp-idf",
+  "idf.port": "COM50",
+  "idf.flashType": "UART",
+  "files.associations": {
+    "example_selection.h": "c"
+  }
+}
