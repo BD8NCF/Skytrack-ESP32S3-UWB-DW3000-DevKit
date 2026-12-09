@@ -18,7 +18,7 @@ extern "C"
 #endif
 
     // Enable the needed example/test. Please enable only one example/test!
-// #define TEST_DS_TWR
+#define TEST_DS_TWR
 
 // #define TEST_READING_DEV_ID
 // #define TEST_SIMPLE_TX
@@ -36,7 +36,7 @@ extern "C"
 //#define TEST_RX_SNIFF
 //#define TEST_DOUBLE_BUFFER_RX
 //#define TEST_RX_TRIM
-#define TEST_SIMPLE_RX_PDOA
+//#define TEST_SIMPLE_RX_PDOA
 //#define TEST_SIMPLE_RX_CIR
 
 // #define TEST_SIMPLE_TX_STS_SDC
