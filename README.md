@@ -97,3 +97,7 @@ The onboard display is an SSD1315. An SSD1315 is essentially a newer SSD1306, an
 The `Dw3000` library is by Yannick SILVA. Only the pin definitions were changed, because the original pins do not match this board. Open `examples/ex_00a_reading_dev_id/ex_00a_reading_dev_id.ino` in the `Dw3000` directory, compile it, and upload it. A serial terminal then prints the DW3000 chip ID.
 
 The other examples under `Dw3000` have not been tested one by one. In principle they should run as well.
+
+## Buy
+
+You can buy this board on Taobao: https://item.taobao.com/item.htm?id=1062690007188

@@ -93,3 +93,7 @@
 `Dw3000` 库的作者是 Yannick SILVA，因为原程序中的引脚定义与本开发板不同，我仅仅只是修改了其中的引脚定义。你可以打开 `Dw3000` 目录下的 `examples/ex_00a_reading_dev_id/ex_00a_reading_dev_id.ino`，编译并上传固件，就可以使用串口工具看到串口输出 DW3000 芯片的 Id。
 
 `Dw3000` 下的其他例子程序我没有逐一测试，理论上应该都可以正常运行。
+
+## 购买
+
+你可以从淘宝购买这个开发板: https://item.taobao.com/item.htm?id=1062690007188
